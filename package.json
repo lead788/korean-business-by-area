@@ -1,6 +1,6 @@
 {
   "name": "korean-business-by-area",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "지역, 위치 반경, 근로자 수 기준으로 사업자를 찾는 Node.js 라이브러리 | Search Korean businesses by region, radius around a location, or number of employees. | searchBusinessesByRegion(), searchNearbyBusinesses(), searchBusinessesByScale() | APICK REST API client",
   "keywords": [
     "korean",
